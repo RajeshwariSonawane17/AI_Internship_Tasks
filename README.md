@@ -34,12 +34,17 @@ Repository for completing and maintaining Artificial Intelligence internship tas
 - **Notebook:** [`Day_2_Pandas_Data_Preprocessing.ipynb`](./Day_2/Day_2_Pandas_Data_Preprocessing.ipynb)
 - **Summary:** Tabular data pre-processing using Pandas, including missing value imputation (`fillna`), outlier filtering, categorical feature encoding (`.map()` and `pd.get_dummies()`), and an 80/20 train-test dataset split (`.sample()`).
 
+### Task 2: Exploratory Data Visualizations
+- **Notebook:** [`Day_2_Exploratory_Data_Visualizations.ipynb`](./Day_2/Day_2_Exploratory_Data_Visualizations.ipynb)
+- **Summary:** Exploratory data visualization using Matplotlib and Seaborn, including distribution curves (`histplot` with KDE), visual correlation plots (`regplot`), feature correlation heatmaps (`heatmap`), and exporting charts as image files.
+
 ## Technologies Used
 - Python
 - Anaconda / Conda
 - JupyterLab
 - NumPy
 - Pandas
+- Matplotlib & Seaborn
 - Git and GitHub
 
 ## Repository Structure
@@ -51,7 +56,8 @@ AI_Internship_Tasks/
 │   └── Day_1_NumPy_Vector_Calculations.ipynb
 │
 ├── Day_2/
-│   └── Day_2_Pandas_Data_Preprocessing.ipynb
+│   ├── Day_2_Pandas_Data_Preprocessing.ipynb
+│   └── Day_2_Exploratory_Data_Visualizations.ipynb
 │
 ├── .gitignore
 └── README.md
